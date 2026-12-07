@@ -1,8 +1,8 @@
 {
-  "ultima_verificacao": "2026-12-07T16:02:24-04:00",
-  "ultima_atualizacao": "2026-12-07T16:02:24-04:00",
+  "ultima_verificacao": "2026-12-07T16:03:56-04:00",
+  "ultima_atualizacao": "2026-12-07T16:03:56-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 2.1,
+  "duracao_segundos": 2.4,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
   "total_processos": 7,
@@ -36,7 +36,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "02/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:02:24-04:00"
+      "consultado_em": "2026-12-07T16:03:56-04:00"
     },
     {
       "numero": "2026.20000.20025.9.035396",
@@ -77,7 +77,7 @@
       "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
       "dataMovimentacao": "07/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:02:24-04:00"
+      "consultado_em": "2026-12-07T16:03:56-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -90,7 +90,7 @@
       "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
       "dataMovimentacao": "07/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:02:24-04:00"
+      "consultado_em": "2026-12-07T16:03:56-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -103,7 +103,7 @@
       "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
       "dataMovimentacao": "07/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:02:24-04:00"
+      "consultado_em": "2026-12-07T16:03:56-04:00"
     }
   ],
   "alertas": [
