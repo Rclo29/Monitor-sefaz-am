@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-09T16:10:58-04:00",
-  "ultima_atualizacao": "2026-12-09T16:10:58-04:00",
+  "ultima_verificacao": "2026-12-09T16:51:20-04:00",
+  "ultima_atualizacao": "2026-12-09T16:51:20-04:00",
   "timezone": "America/Manaus",
   "duracao_segundos": 1.6,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 7,
+  "total_processos": 6,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 3,
+  "novos_alertas": 0,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -24,19 +24,6 @@
       "erro": "",
       "consultado_em": "2026-11-16T10:12:45-04:00",
       "modo_consulta": "direta"
-    },
-    {
-      "numero": "01.03.043201.010026/2026-83",
-      "origem": "sefaz",
-      "cod_protocolo": "",
-      "situacao": "Aberto",
-      "interessado": "SUPERINTENDÊNCIA ESTADUAL DE HABITAÇÃO - SUHAB",
-      "assunto": "1028 - RECEBIMENTOS DE OFÍCIOS",
-      "setor": "GLC",
-      "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "dataMovimentacao": "02/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-09T16:10:58-04:00"
     },
     {
       "numero": "2026.20000.20025.9.035396",
@@ -77,7 +64,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:10:58-04:00"
+      "consultado_em": "2026-12-09T16:51:20-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -90,7 +77,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:10:58-04:00"
+      "consultado_em": "2026-12-09T16:51:20-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -103,7 +90,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:10:58-04:00"
+      "consultado_em": "2026-12-09T16:51:20-04:00"
     }
   ],
   "alertas": [
@@ -139,39 +126,6 @@
       "data_movimentacao": "09/12/2026",
       "setor": "GSERV",
       "evento": "59 - TRAMITANDO"
-    },
-    {
-      "numero": "01.03.043201.010026/2026-83",
-      "origem": "sefaz",
-      "data": "2026-11-27T12:49:42-04:00",
-      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "movimentacao_anterior": "24/11/2026|PROJUR|2 - ACOMPANHAR PROCESSAMENTO E ENCAMINHAR AO SETOR",
-      "movimentacao_atual": "27/11/2026|G267177|245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "data_movimentacao": "27/11/2026",
-      "setor": "G267177",
-      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
-    },
-    {
-      "numero": "01.03.043201.010026/2026-83",
-      "origem": "sefaz",
-      "data": "2026-11-24T15:53:15-04:00",
-      "mensagem": "Nova movimentação: 2 - ACOMPANHAR PROCESSAMENTO E ENCAMINHAR AO SETOR",
-      "movimentacao_anterior": "24/11/2026|DITEC|50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "movimentacao_atual": "24/11/2026|PROJUR|2 - ACOMPANHAR PROCESSAMENTO E ENCAMINHAR AO SETOR",
-      "data_movimentacao": "24/11/2026",
-      "setor": "PROJUR",
-      "evento": "2 - ACOMPANHAR PROCESSAMENTO E ENCAMINHAR AO SETOR"
-    },
-    {
-      "numero": "01.03.043201.010026/2026-83",
-      "origem": "sefaz",
-      "data": "2026-11-24T12:32:27-04:00",
-      "mensagem": "Nova movimentação: 50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "movimentacao_anterior": "19/11/2026|DITEC|50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "movimentacao_atual": "24/11/2026|DITEC|50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "data_movimentacao": "24/11/2026",
-      "setor": "DITEC",
-      "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO"
     }
   ]
 }
