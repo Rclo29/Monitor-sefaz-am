@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-07T16:03:56-04:00",
-  "ultima_atualizacao": "2026-12-07T16:03:56-04:00",
+  "ultima_verificacao": "2026-12-09T16:10:58-04:00",
+  "ultima_atualizacao": "2026-12-09T16:10:58-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 2.4,
+  "duracao_segundos": 1.6,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
   "total_processos": 7,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 0,
+  "novos_alertas": 3,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -36,7 +36,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "02/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:03:56-04:00"
+      "consultado_em": "2026-12-09T16:10:58-04:00"
     },
     {
       "numero": "2026.20000.20025.9.035396",
@@ -73,11 +73,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GECC",
-      "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
-      "dataMovimentacao": "07/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:03:56-04:00"
+      "consultado_em": "2026-12-09T16:10:58-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -86,11 +86,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GECC",
-      "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
-      "dataMovimentacao": "07/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:03:56-04:00"
+      "consultado_em": "2026-12-09T16:10:58-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -99,14 +99,47 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GECC",
-      "evento": "203 - DOCUMENTO ORIGINADO NO SETOR",
-      "dataMovimentacao": "07/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-07T16:03:56-04:00"
+      "consultado_em": "2026-12-09T16:10:58-04:00"
     }
   ],
   "alertas": [
+    {
+      "numero": "01.01.028101.045312/2026-23",
+      "origem": "sefaz",
+      "data": "2026-12-09T16:10:58-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "07/12/2026|GECC|203 - DOCUMENTO ORIGINADO NO SETOR",
+      "movimentacao_atual": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "data_movimentacao": "09/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.045311/2026-89",
+      "origem": "sefaz",
+      "data": "2026-12-09T16:10:58-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "07/12/2026|GECC|203 - DOCUMENTO ORIGINADO NO SETOR",
+      "movimentacao_atual": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "data_movimentacao": "09/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.045313/2026-78",
+      "origem": "sefaz",
+      "data": "2026-12-09T16:10:58-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "07/12/2026|GECC|203 - DOCUMENTO ORIGINADO NO SETOR",
+      "movimentacao_atual": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "data_movimentacao": "09/12/2026",
+      "setor": "GSERV",
+      "evento": "59 - TRAMITANDO"
+    },
     {
       "numero": "01.03.043201.010026/2026-83",
       "origem": "sefaz",
