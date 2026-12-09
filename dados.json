@@ -1,11 +1,11 @@
 {
-  "ultima_verificacao": "2026-12-09T16:51:20-04:00",
-  "ultima_atualizacao": "2026-12-09T16:51:20-04:00",
+  "ultima_verificacao": "2026-12-09T16:52:54-04:00",
+  "ultima_atualizacao": "2026-12-09T16:52:54-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 1.6,
+  "duracao_segundos": 1.7,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 6,
+  "total_processos": 8,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
@@ -64,7 +64,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:51:20-04:00"
+      "consultado_em": "2026-12-09T16:52:54-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -77,7 +77,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:51:20-04:00"
+      "consultado_em": "2026-12-09T16:52:54-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -90,7 +90,33 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "09/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:51:20-04:00"
+      "consultado_em": "2026-12-09T16:52:54-04:00"
+    },
+    {
+      "numero": "01.01.028101.045315/2026-67",
+      "origem": "sefaz",
+      "cod_protocolo": "",
+      "situacao": "Aberto",
+      "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
+      "assunto": "137 - PAGAMENTO DE FORNECEDORES",
+      "setor": "GEMAN",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "09/12/2026",
+      "erro": "",
+      "consultado_em": "2026-12-09T16:52:54-04:00"
+    },
+    {
+      "numero": "01.01.028101.045314/2026-12",
+      "origem": "sefaz",
+      "cod_protocolo": "",
+      "situacao": "Aberto",
+      "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
+      "assunto": "137 - PAGAMENTO DE FORNECEDORES",
+      "setor": "GEMAN",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "09/12/2026",
+      "erro": "",
+      "consultado_em": "2026-12-09T16:52:54-04:00"
     }
   ],
   "alertas": [
