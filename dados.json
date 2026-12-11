@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-09T16:52:54-04:00",
-  "ultima_atualizacao": "2026-12-09T16:52:54-04:00",
+  "ultima_verificacao": "2026-12-11T09:27:04-04:00",
+  "ultima_atualizacao": "2026-12-11T09:27:04-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 1.7,
+  "duracao_segundos": 2.6,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 8,
+  "total_processos": 9,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 0,
+  "novos_alertas": 5,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -60,11 +60,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GSERV",
-      "evento": "59 - TRAMITANDO",
-      "dataMovimentacao": "09/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "dataMovimentacao": "10/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:52:54-04:00"
+      "consultado_em": "2026-12-11T09:27:04-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -73,11 +73,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GSERV",
-      "evento": "59 - TRAMITANDO",
-      "dataMovimentacao": "09/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "dataMovimentacao": "10/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:52:54-04:00"
+      "consultado_em": "2026-12-11T09:27:04-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -86,11 +86,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GSERV",
-      "evento": "59 - TRAMITANDO",
-      "dataMovimentacao": "09/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "dataMovimentacao": "10/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:52:54-04:00"
+      "consultado_em": "2026-12-11T09:27:04-04:00"
     },
     {
       "numero": "01.01.028101.045315/2026-67",
@@ -99,11 +99,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GEMAN",
+      "setor": "G233752",
       "evento": "59 - TRAMITANDO",
-      "dataMovimentacao": "09/12/2026",
+      "dataMovimentacao": "10/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:52:54-04:00"
+      "consultado_em": "2026-12-11T09:27:04-04:00"
     },
     {
       "numero": "01.01.028101.045314/2026-12",
@@ -112,14 +112,83 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GEMAN",
+      "setor": "G233752",
       "evento": "59 - TRAMITANDO",
-      "dataMovimentacao": "09/12/2026",
+      "dataMovimentacao": "10/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-09T16:52:54-04:00"
+      "consultado_em": "2026-12-11T09:27:04-04:00"
+    },
+    {
+      "numero": "2026.20000.20011.9.036513",
+      "origem": "semef",
+      "cod_protocolo": "11928244",
+      "situacao": "Consulta direta",
+      "interessado": "",
+      "assunto": "",
+      "setor": "",
+      "evento": "",
+      "dataMovimentacao": "",
+      "erro": "",
+      "consultado_em": "",
+      "modo_consulta": "direta"
     }
   ],
   "alertas": [
+    {
+      "numero": "01.01.028101.045314/2026-12",
+      "origem": "sefaz",
+      "data": "2026-12-11T09:27:04-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "09/12/2026|GEMAN|59 - TRAMITANDO",
+      "movimentacao_atual": "10/12/2026|G233752|59 - TRAMITANDO",
+      "data_movimentacao": "10/12/2026",
+      "setor": "G233752",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.045315/2026-67",
+      "origem": "sefaz",
+      "data": "2026-12-11T09:27:04-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "09/12/2026|GEMAN|59 - TRAMITANDO",
+      "movimentacao_atual": "10/12/2026|G233752|59 - TRAMITANDO",
+      "data_movimentacao": "10/12/2026",
+      "setor": "G233752",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.045312/2026-23",
+      "origem": "sefaz",
+      "data": "2026-12-11T09:27:04-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "movimentacao_atual": "10/12/2026|T015481|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "10/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.045311/2026-89",
+      "origem": "sefaz",
+      "data": "2026-12-11T09:27:04-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "movimentacao_atual": "10/12/2026|T015481|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "10/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.045313/2026-78",
+      "origem": "sefaz",
+      "data": "2026-12-11T09:27:04-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "09/12/2026|GSERV|59 - TRAMITANDO",
+      "movimentacao_atual": "10/12/2026|T015481|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "10/12/2026",
+      "setor": "T015481",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
     {
       "numero": "01.01.028101.045312/2026-23",
       "origem": "sefaz",
