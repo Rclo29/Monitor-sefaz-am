@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-15T16:42:37-04:00",
-  "ultima_atualizacao": "2026-12-15T16:42:37-04:00",
+  "ultima_verificacao": "2026-12-16T09:44:05-04:00",
+  "ultima_atualizacao": "2026-12-16T09:44:05-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 2.9,
+  "duracao_segundos": 9.8,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 8,
-  "erros": 0,
-  "processos_nao_atualizados": 0,
+  "total_processos": 9,
+  "erros": 1,
+  "processos_nao_atualizados": 1,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 5,
+  "novos_alertas": 3,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -46,11 +46,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GECC",
-      "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "dataMovimentacao": "15/12/2026",
+      "setor": "G014150",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-15T16:42:37-04:00"
+      "consultado_em": "2026-12-16T09:43:57-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -62,8 +62,8 @@
       "setor": "GECC",
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "15/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-15T16:42:37-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Read timed out. (read timeout=8)",
+      "consultado_em": "2026-12-16T09:44:05-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -72,11 +72,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GECC",
-      "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
-      "dataMovimentacao": "15/12/2026",
+      "setor": "G014150",
+      "evento": "59 - TRAMITANDO",
+      "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-15T16:42:37-04:00"
+      "consultado_em": "2026-12-16T09:43:57-04:00"
     },
     {
       "numero": "01.01.028101.045315/2026-67",
@@ -85,11 +85,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GEFIN",
+      "setor": "GEFIN/SEFAZ",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "dataMovimentacao": "15/12/2026",
+      "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-15T16:42:37-04:00"
+      "consultado_em": "2026-12-16T09:43:57-04:00"
     },
     {
       "numero": "01.01.028101.045314/2026-12",
@@ -102,7 +102,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "15/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-15T16:42:37-04:00"
+      "consultado_em": "2026-12-16T09:43:57-04:00"
     },
     {
       "numero": "2026.20000.20011.9.036513",
@@ -117,9 +117,56 @@
       "erro": "",
       "consultado_em": "",
       "modo_consulta": "direta"
+    },
+    {
+      "numero": "2026.18000.19982.0.023508",
+      "origem": "semef",
+      "cod_protocolo": "11391914",
+      "situacao": "Consulta direta",
+      "interessado": "",
+      "assunto": "",
+      "setor": "",
+      "evento": "",
+      "dataMovimentacao": "",
+      "erro": "",
+      "consultado_em": "",
+      "modo_consulta": "direta"
     }
   ],
   "alertas": [
+    {
+      "numero": "01.01.028101.045315/2026-67",
+      "origem": "sefaz",
+      "data": "2026-12-16T09:44:05-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "15/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "16/12/2026|GEFIN/SEFAZ|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "16/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.045312/2026-23",
+      "origem": "sefaz",
+      "data": "2026-12-16T09:44:05-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "15/12/2026|GECC|50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
+      "movimentacao_atual": "16/12/2026|G014150|59 - TRAMITANDO",
+      "data_movimentacao": "16/12/2026",
+      "setor": "G014150",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.045313/2026-78",
+      "origem": "sefaz",
+      "data": "2026-12-16T09:44:05-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "15/12/2026|GECC|50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
+      "movimentacao_atual": "16/12/2026|G014150|59 - TRAMITANDO",
+      "data_movimentacao": "16/12/2026",
+      "setor": "G014150",
+      "evento": "59 - TRAMITANDO"
+    },
     {
       "numero": "01.01.028101.045314/2026-12",
       "origem": "sefaz",
