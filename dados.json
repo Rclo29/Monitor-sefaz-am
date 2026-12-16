@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-16T16:33:49-04:00",
-  "ultima_atualizacao": "2026-12-16T16:33:49-04:00",
+  "ultima_verificacao": "2026-12-16T16:35:59-04:00",
+  "ultima_atualizacao": "2026-12-16T16:35:59-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 1.8,
+  "duracao_segundos": 2.7,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
   "total_processos": 10,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 4,
+  "novos_alertas": 0,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -50,7 +50,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-16T16:33:49-04:00"
+      "consultado_em": "2026-12-16T16:35:59-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -63,7 +63,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-16T16:33:49-04:00"
+      "consultado_em": "2026-12-16T16:35:59-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -76,7 +76,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-16T16:33:49-04:00"
+      "consultado_em": "2026-12-16T16:35:59-04:00"
     },
     {
       "numero": "01.01.028101.045315/2026-67",
@@ -89,7 +89,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-16T16:33:49-04:00"
+      "consultado_em": "2026-12-16T16:35:59-04:00"
     },
     {
       "numero": "01.01.028101.045314/2026-12",
@@ -102,7 +102,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-16T16:33:49-04:00"
+      "consultado_em": "2026-12-16T16:35:59-04:00"
     },
     {
       "numero": "2026.20000.20011.9.036513",
