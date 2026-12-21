@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-21T17:15:19-04:00",
-  "ultima_atualizacao": "2026-12-21T17:15:19-04:00",
+  "ultima_verificacao": "2026-12-21T17:16:39-04:00",
+  "ultima_atualizacao": "2026-12-21T17:16:39-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 6.1,
+  "duracao_segundos": 5.0,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
   "total_processos": 28,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 6,
+  "novos_alertas": 0,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -92,7 +92,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046231/2026-40",
@@ -105,7 +105,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:16-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046232/2026-95",
@@ -118,7 +118,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046253/2026-00",
@@ -131,7 +131,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046235/2026-29",
@@ -144,7 +144,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046244/2026-10",
@@ -157,7 +157,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046272/2026-37",
@@ -170,7 +170,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046273/2026-81",
@@ -183,7 +183,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046447/2026-06",
@@ -196,7 +196,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:16-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046275/2026-70",
@@ -209,7 +209,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:15-04:00"
+      "consultado_em": "2026-12-21T17:16:37-04:00"
     },
     {
       "numero": "01.01.028101.046299/2026-20",
@@ -222,7 +222,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046302/2026-05",
@@ -235,7 +235,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046448/2026-50",
@@ -248,7 +248,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046449/2026-03",
@@ -261,7 +261,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046243/2026-80",
@@ -274,7 +274,7 @@
       "evento": "",
       "dataMovimentacao": "",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046450/2026-20",
@@ -287,7 +287,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:17-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046638/2026-78",
@@ -300,7 +300,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:18-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046652/2026-71",
@@ -313,7 +313,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:18-04:00"
+      "consultado_em": "2026-12-21T17:16:38-04:00"
     },
     {
       "numero": "01.01.028101.046589/2026-73",
@@ -326,7 +326,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:18-04:00"
+      "consultado_em": "2026-12-21T17:16:39-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -339,7 +339,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:18-04:00"
+      "consultado_em": "2026-12-21T17:16:39-04:00"
     },
     {
       "numero": "01.01.028101.046664/2026-04",
@@ -352,7 +352,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:19-04:00"
+      "consultado_em": "2026-12-21T17:16:39-04:00"
     },
     {
       "numero": "01.01.028101.046670/2026-53",
@@ -365,7 +365,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "18/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T17:15:18-04:00"
+      "consultado_em": "2026-12-21T17:16:39-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
