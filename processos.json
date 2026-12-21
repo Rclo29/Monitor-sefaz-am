@@ -31,11 +31,6 @@
       "cod_protocolo": ""
     },
     {
-      "numero": "01.01.028101.045314/2026-12",
-      "origem": "sefaz",
-      "cod_protocolo": ""
-    },
-    {
       "numero": "2026.20000.20011.9.036513",
       "origem": "semef",
       "cod_protocolo": "11928244"
@@ -52,7 +47,8 @@
     },
     {
       "numero": "01.03.043201.011857/2026-72",
-      "origem": "sefaz"
+      "origem": "sefaz",
+      "cod_protocolo": ""
     }
   ]
 }
