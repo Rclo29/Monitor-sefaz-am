@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-21T10:40:36-04:00",
-  "ultima_atualizacao": "2026-12-21T10:40:36-04:00",
+  "ultima_verificacao": "2026-12-21T10:52:19-04:00",
+  "ultima_atualizacao": "2026-12-21T10:52:19-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 3.6,
+  "duracao_segundos": 2.6,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 11,
+  "total_processos": 10,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 3,
+  "novos_alertas": 0,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -50,7 +50,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
+      "consultado_em": "2026-12-21T10:52:19-04:00"
     },
     {
       "numero": "01.01.028101.045311/2026-89",
@@ -63,7 +63,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
+      "consultado_em": "2026-12-21T10:52:19-04:00"
     },
     {
       "numero": "01.01.028101.045312/2026-23",
@@ -76,7 +76,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "17/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
+      "consultado_em": "2026-12-21T10:52:19-04:00"
     },
     {
       "numero": "01.01.028101.045315/2026-67",
@@ -89,20 +89,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "16/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
-    },
-    {
-      "numero": "01.01.028101.045314/2026-12",
-      "origem": "sefaz",
-      "cod_protocolo": "",
-      "situacao": "Aberto",
-      "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
-      "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GEFIN",
-      "evento": "68 - SOBRESTADO",
-      "dataMovimentacao": "16/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
+      "consultado_em": "2026-12-21T10:52:19-04:00"
     },
     {
       "numero": "2026.20000.20011.9.036513",
@@ -157,7 +144,7 @@
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO",
       "dataMovimentacao": "21/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-21T10:40:36-04:00"
+      "consultado_em": "2026-12-21T10:52:19-04:00"
     }
   ],
   "alertas": [
@@ -191,17 +178,6 @@
       "movimentacao_anterior": "16/12/2026|DEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "movimentacao_atual": "17/12/2026|GEFIN|68 - SOBRESTADO",
       "data_movimentacao": "17/12/2026",
-      "setor": "GEFIN",
-      "evento": "68 - SOBRESTADO"
-    },
-    {
-      "numero": "01.01.028101.045314/2026-12",
-      "origem": "sefaz",
-      "data": "2026-12-16T16:33:49-04:00",
-      "mensagem": "Nova movimentação: 68 - SOBRESTADO",
-      "movimentacao_anterior": "15/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "movimentacao_atual": "16/12/2026|GEFIN|68 - SOBRESTADO",
-      "data_movimentacao": "16/12/2026",
       "setor": "GEFIN",
       "evento": "68 - SOBRESTADO"
     },
@@ -272,17 +248,6 @@
       "evento": "59 - TRAMITANDO"
     },
     {
-      "numero": "01.01.028101.045314/2026-12",
-      "origem": "sefaz",
-      "data": "2026-12-15T16:42:37-04:00",
-      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "movimentacao_anterior": "10/12/2026|G233752|59 - TRAMITANDO",
-      "movimentacao_atual": "15/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
-      "data_movimentacao": "15/12/2026",
-      "setor": "GEFIN",
-      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
-    },
-    {
       "numero": "01.01.028101.045315/2026-67",
       "origem": "sefaz",
       "data": "2026-12-15T16:42:37-04:00",
@@ -325,17 +290,6 @@
       "data_movimentacao": "15/12/2026",
       "setor": "GECC",
       "evento": "50 - CONHECIMENTO E PROVIDENCIAS, NOS TERMOS DO DESPACHO ANEXO"
-    },
-    {
-      "numero": "01.01.028101.045314/2026-12",
-      "origem": "sefaz",
-      "data": "2026-12-11T09:27:04-04:00",
-      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
-      "movimentacao_anterior": "09/12/2026|GEMAN|59 - TRAMITANDO",
-      "movimentacao_atual": "10/12/2026|G233752|59 - TRAMITANDO",
-      "data_movimentacao": "10/12/2026",
-      "setor": "G233752",
-      "evento": "59 - TRAMITANDO"
     },
     {
       "numero": "01.01.028101.045315/2026-67",
