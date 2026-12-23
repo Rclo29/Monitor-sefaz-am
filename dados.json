@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-23T16:11:38-04:00",
-  "ultima_atualizacao": "2026-12-23T16:11:38-04:00",
+  "ultima_verificacao": "2026-12-23T18:39:15-04:00",
+  "ultima_atualizacao": "2026-12-23T18:39:15-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 5.1,
+  "duracao_segundos": 3.0,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
   "total_processos": 16,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 0,
+  "novos_alertas": 9,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -50,7 +50,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "22/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046272/2026-37",
@@ -60,10 +60,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046447/2026-06",
@@ -73,10 +73,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046275/2026-70",
@@ -86,10 +86,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046302/2026-05",
@@ -99,10 +99,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046448/2026-50",
@@ -115,7 +115,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046449/2026-03",
@@ -125,10 +125,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046450/2026-20",
@@ -137,11 +137,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "GEFIN",
-      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046638/2026-78",
@@ -151,10 +151,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:15-04:00"
     },
     {
       "numero": "01.01.028101.046652/2026-71",
@@ -164,10 +164,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:36-04:00"
+      "consultado_em": "2026-12-23T18:39:14-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -180,7 +180,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:38-04:00"
+      "consultado_em": "2026-12-23T18:39:15-04:00"
     },
     {
       "numero": "01.01.028101.046664/2026-04",
@@ -190,10 +190,10 @@
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
       "setor": "GEFIN/SEFAZ",
-      "evento": "59 - TRAMITANDO",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T16:11:38-04:00"
+      "consultado_em": "2026-12-23T18:39:15-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
@@ -225,6 +225,105 @@
     }
   ],
   "alertas": [
+    {
+      "numero": "01.01.028101.046664/2026-04",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046652/2026-71",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046638/2026-78",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046450/2026-20",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 59 - TRAMITANDO",
+      "movimentacao_anterior": "23/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "59 - TRAMITANDO"
+    },
+    {
+      "numero": "01.01.028101.046449/2026-03",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046302/2026-05",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046275/2026-70",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046447/2026-06",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
+    {
+      "numero": "01.01.028101.046272/2026-37",
+      "origem": "sefaz",
+      "data": "2026-12-23T18:39:15-04:00",
+      "mensagem": "Nova movimentação: 192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "movimentacao_anterior": "23/12/2026|GEFIN/SEFAZ|59 - TRAMITANDO",
+      "movimentacao_atual": "23/12/2026|GEFIN/SEFAZ|192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN/SEFAZ",
+      "evento": "192 - REGISTRO DE NL VALIDADO NO SISTEMA AFI"
+    },
     {
       "numero": "01.01.028101.046272/2026-37",
       "origem": "sefaz",
