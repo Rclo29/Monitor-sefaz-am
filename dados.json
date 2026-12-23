@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-23T13:31:13-04:00",
-  "ultima_atualizacao": "2026-12-23T13:31:13-04:00",
+  "ultima_verificacao": "2026-12-23T13:32:36-04:00",
+  "ultima_atualizacao": "2026-12-23T13:32:36-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 7.2,
+  "duracao_segundos": 13.3,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 27,
-  "erros": 0,
-  "processos_nao_atualizados": 0,
+  "total_processos": 26,
+  "erros": 21,
+  "processos_nao_atualizados": 21,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 4,
+  "novos_alertas": 0,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -23,20 +23,6 @@
       "dataMovimentacao": "05/11/2026",
       "erro": "",
       "consultado_em": "2026-11-16T10:12:45-04:00",
-      "modo_consulta": "direta"
-    },
-    {
-      "numero": "2026.20000.20025.9.035396",
-      "origem": "semef",
-      "cod_protocolo": "11878670",
-      "situacao": "Consulta direta",
-      "interessado": "",
-      "assunto": "",
-      "setor": "",
-      "evento": "",
-      "dataMovimentacao": "",
-      "erro": "",
-      "consultado_em": "",
       "modo_consulta": "direta"
     },
     {
@@ -77,8 +63,8 @@
       "setor": "G267177",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "22/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.03.043201.011857/2026-72 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b5280>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046231/2026-40",
@@ -90,8 +76,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046231/2026-40 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b5c70>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046232/2026-95",
@@ -103,8 +89,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046232/2026-95 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b5940>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046253/2026-00",
@@ -116,8 +102,8 @@
       "setor": "GEFIN",
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "22/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046253/2026-00 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b64b0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046235/2026-29",
@@ -129,8 +115,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046235/2026-29 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b6f00>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046244/2026-10",
@@ -142,8 +128,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046244/2026-10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b7a40>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046272/2026-37",
@@ -155,8 +141,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046272/2026-37 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e0f50>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046273/2026-81",
@@ -168,8 +154,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046273/2026-81 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e0bf0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046447/2026-06",
@@ -181,8 +167,8 @@
       "setor": "GEFIN/SEFAZ",
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046447/2026-06 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e1a60>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046275/2026-70",
@@ -194,8 +180,8 @@
       "setor": "GEFIN/SEFAZ",
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:08-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046275/2026-70 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e2390>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046299/2026-20",
@@ -207,8 +193,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046299/2026-20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b4380>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046302/2026-05",
@@ -220,8 +206,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046302/2026-05 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e3080>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046448/2026-50",
@@ -233,8 +219,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046448/2026-50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1503011f0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046449/2026-03",
@@ -246,8 +232,8 @@
       "setor": "GEFIN/SEFAZ",
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046449/2026-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa150301040>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046450/2026-20",
@@ -259,8 +245,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046450/2026-20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b4a70>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046638/2026-78",
@@ -272,8 +258,8 @@
       "setor": "GEFIN/SEFAZ",
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046638/2026-78 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e1a90>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046652/2026-71",
@@ -285,8 +271,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046652/2026-71 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1503000b0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046589/2026-73",
@@ -298,8 +284,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046589/2026-73 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1503009b0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -311,8 +297,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046641/2026-91 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534e0b60>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046664/2026-04",
@@ -324,8 +310,8 @@
       "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:10-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046664/2026-04 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1553637d0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "01.01.028101.046670/2026-53",
@@ -337,8 +323,8 @@
       "setor": "G000050",
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T13:31:13-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Max retries exceeded with url: /processo/01.01.028101.046670/2026-53 (Caused by ConnectTimeoutError(<HTTPSConnection(host='online.sefaz.am.gov.br', port=443) at 0x7fa1534b67b0>, 'Connection to online.sefaz.am.gov.br timed out. (connect timeout=4)'))",
+      "consultado_em": "2026-12-23T13:32:36-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
