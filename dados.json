@@ -1,13 +1,13 @@
 {
-  "ultima_verificacao": "2026-12-23T15:51:33-04:00",
-  "ultima_atualizacao": "2026-12-23T15:51:33-04:00",
+  "ultima_verificacao": "2026-12-23T15:58:28-04:00",
+  "ultima_atualizacao": "2026-12-23T15:58:28-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 4.2,
+  "duracao_segundos": 9.2,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 17,
-  "erros": 0,
-  "processos_nao_atualizados": 0,
+  "total_processos": 16,
+  "erros": 1,
+  "processos_nao_atualizados": 1,
   "processos_tempo_excedido": 0,
   "novos_alertas": 0,
   "processos": [
@@ -40,20 +40,6 @@
       "modo_consulta": "direta"
     },
     {
-      "numero": "2026.20000.20011.9.036975",
-      "origem": "semef",
-      "cod_protocolo": "11948739",
-      "situacao": "Consulta direta",
-      "interessado": "",
-      "assunto": "",
-      "setor": "",
-      "evento": "",
-      "dataMovimentacao": "",
-      "erro": "",
-      "consultado_em": "",
-      "modo_consulta": "direta"
-    },
-    {
       "numero": "01.03.043201.011857/2026-72",
       "origem": "sefaz",
       "cod_protocolo": "",
@@ -64,7 +50,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "22/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046272/2026-37",
@@ -77,7 +63,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046447/2026-06",
@@ -90,7 +76,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046275/2026-70",
@@ -102,8 +88,8 @@
       "setor": "GEFIN/SEFAZ",
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
-      "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "erro": "HTTPSConnectionPool(host='online.sefaz.am.gov.br', port=443): Read timed out. (read timeout=8)",
+      "consultado_em": "2026-12-23T15:58:28-04:00"
     },
     {
       "numero": "01.01.028101.046302/2026-05",
@@ -116,7 +102,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046448/2026-50",
@@ -129,7 +115,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046449/2026-03",
@@ -142,7 +128,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046450/2026-20",
@@ -155,7 +141,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046638/2026-78",
@@ -168,7 +154,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046652/2026-71",
@@ -181,7 +167,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:31-04:00"
+      "consultado_em": "2026-12-23T15:58:20-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -194,7 +180,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:32-04:00"
+      "consultado_em": "2026-12-23T15:58:21-04:00"
     },
     {
       "numero": "01.01.028101.046664/2026-04",
@@ -207,7 +193,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T15:51:33-04:00"
+      "consultado_em": "2026-12-23T15:58:22-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
