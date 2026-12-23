@@ -1,15 +1,15 @@
 {
-  "ultima_verificacao": "2026-12-23T13:29:02-04:00",
-  "ultima_atualizacao": "2026-12-23T13:29:02-04:00",
+  "ultima_verificacao": "2026-12-23T13:31:13-04:00",
+  "ultima_atualizacao": "2026-12-23T13:31:13-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 5.8,
+  "duracao_segundos": 7.2,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 28,
+  "total_processos": 27,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
-  "novos_alertas": 9,
+  "novos_alertas": 4,
   "processos": [
     {
       "numero": "2026.20000.20009.9.031822",
@@ -54,20 +54,6 @@
       "modo_consulta": "direta"
     },
     {
-      "numero": "2026.18000.19982.0.023508",
-      "origem": "semef",
-      "cod_protocolo": "11391914",
-      "situacao": "Consulta direta",
-      "interessado": "",
-      "assunto": "",
-      "setor": "",
-      "evento": "",
-      "dataMovimentacao": "",
-      "erro": "",
-      "consultado_em": "",
-      "modo_consulta": "direta"
-    },
-    {
       "numero": "2026.20000.20011.9.036975",
       "origem": "semef",
       "cod_protocolo": "11948739",
@@ -92,7 +78,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "22/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046231/2026-40",
@@ -105,7 +91,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046232/2026-95",
@@ -118,7 +104,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046253/2026-00",
@@ -131,7 +117,7 @@
       "evento": "68 - SOBRESTADO",
       "dataMovimentacao": "22/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:00-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046235/2026-29",
@@ -144,7 +130,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046244/2026-10",
@@ -157,7 +143,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046272/2026-37",
@@ -170,7 +156,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046273/2026-81",
@@ -183,7 +169,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:00-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046447/2026-06",
@@ -196,7 +182,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046275/2026-70",
@@ -209,7 +195,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:28:59-04:00"
+      "consultado_em": "2026-12-23T13:31:08-04:00"
     },
     {
       "numero": "01.01.028101.046299/2026-20",
@@ -222,7 +208,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:00-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046302/2026-05",
@@ -235,7 +221,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046448/2026-50",
@@ -244,11 +230,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "DEFIN",
+      "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046449/2026-03",
@@ -261,7 +247,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046450/2026-20",
@@ -270,11 +256,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "DEFIN",
+      "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046638/2026-78",
@@ -287,7 +273,7 @@
       "evento": "59 - TRAMITANDO",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046652/2026-71",
@@ -296,11 +282,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "DEFIN",
+      "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046589/2026-73",
@@ -313,7 +299,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -322,11 +308,11 @@
       "situacao": "Aberto",
       "interessado": "PLATINA SERVICOS DE ENGENHARIA LTDA",
       "assunto": "137 - PAGAMENTO DE FORNECEDORES",
-      "setor": "DEFIN",
+      "setor": "GEFIN",
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046664/2026-04",
@@ -339,7 +325,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:01-04:00"
+      "consultado_em": "2026-12-23T13:31:10-04:00"
     },
     {
       "numero": "01.01.028101.046670/2026-53",
@@ -352,7 +338,7 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-23T13:29:02-04:00"
+      "consultado_em": "2026-12-23T13:31:13-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
@@ -384,6 +370,50 @@
     }
   ],
   "alertas": [
+    {
+      "numero": "01.01.028101.046641/2026-91",
+      "origem": "sefaz",
+      "data": "2026-12-23T13:31:13-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "23/12/2026|DEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "23/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.046652/2026-71",
+      "origem": "sefaz",
+      "data": "2026-12-23T13:31:13-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "23/12/2026|DEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "23/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.046450/2026-20",
+      "origem": "sefaz",
+      "data": "2026-12-23T13:31:13-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "23/12/2026|DEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "23/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
+    {
+      "numero": "01.01.028101.046448/2026-50",
+      "origem": "sefaz",
+      "data": "2026-12-23T13:31:13-04:00",
+      "mensagem": "Nova movimentação: 245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_anterior": "23/12/2026|DEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "movimentacao_atual": "23/12/2026|GEFIN|245 - PARA ANÁLISE E PROVIDÊNCIAS",
+      "data_movimentacao": "23/12/2026",
+      "setor": "GEFIN",
+      "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS"
+    },
     {
       "numero": "01.01.028101.046670/2026-53",
       "origem": "sefaz",
