@@ -1,11 +1,11 @@
 {
-  "ultima_verificacao": "2026-12-25T12:22:38-04:00",
-  "ultima_atualizacao": "2026-12-25T12:22:38-04:00",
+  "ultima_verificacao": "2026-12-25T12:23:12-04:00",
+  "ultima_atualizacao": "2026-12-25T12:23:12-04:00",
   "timezone": "America/Manaus",
-  "duracao_segundos": 2.1,
+  "duracao_segundos": 1.8,
   "tempo_excedido": false,
   "limite_execucao_segundos": 120,
-  "total_processos": 6,
+  "total_processos": 4,
   "erros": 0,
   "processos_nao_atualizados": 0,
   "processos_tempo_excedido": 0,
@@ -26,20 +26,6 @@
       "modo_consulta": "direta"
     },
     {
-      "numero": "2026.20000.20011.9.036513",
-      "origem": "semef",
-      "cod_protocolo": "11928244",
-      "situacao": "Consulta direta",
-      "interessado": "",
-      "assunto": "",
-      "setor": "",
-      "evento": "",
-      "dataMovimentacao": "",
-      "erro": "",
-      "consultado_em": "",
-      "modo_consulta": "direta"
-    },
-    {
       "numero": "01.03.043201.011857/2026-72",
       "origem": "sefaz",
       "cod_protocolo": "",
@@ -50,7 +36,7 @@
       "evento": "245 - PARA ANÁLISE E PROVIDÊNCIAS",
       "dataMovimentacao": "22/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-25T12:22:38-04:00"
+      "consultado_em": "2026-12-25T12:23:12-04:00"
     },
     {
       "numero": "01.01.028101.046641/2026-91",
@@ -63,26 +49,12 @@
       "evento": "191 - VALIDAR REGISTRO DE NL NO SISTEMA AFI",
       "dataMovimentacao": "23/12/2026",
       "erro": "",
-      "consultado_em": "2026-12-25T12:22:38-04:00"
+      "consultado_em": "2026-12-25T12:23:12-04:00"
     },
     {
       "numero": "2026.20000.20009.9.037558",
       "origem": "semef",
       "cod_protocolo": "11970504",
-      "situacao": "Consulta direta",
-      "interessado": "",
-      "assunto": "",
-      "setor": "",
-      "evento": "",
-      "dataMovimentacao": "",
-      "erro": "",
-      "consultado_em": "",
-      "modo_consulta": "direta"
-    },
-    {
-      "numero": "2026.20000.20009.9.037072",
-      "origem": "semef",
-      "cod_protocolo": "11953087",
       "situacao": "Consulta direta",
       "interessado": "",
       "assunto": "",
